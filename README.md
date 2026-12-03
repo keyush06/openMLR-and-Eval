@@ -1,6 +1,6 @@
 # OpenMLR and Eval: red-teaming an AI reviewer's grader
 
-The red-teaming work I do at my organization is under NDA, so I can't share it. I built this repo to show how I approach red teaming, using an open-source project instead.
+The red-teaming work that I worked on was under NDA, so I can't share it. I built this repo to show how I approached red teaming for the evaluation harness for one of our important processes (MLR), using an open-source project instead.
 
 **The target:** [OpenMLR](OPENMLR_README.md), an open-source tool by Prosper Otemuyiwa ([@unicodeveloper](https://github.com/unicodeveloper)) that uses LLMs to pre-check pharma ads the way a medical, legal and regulatory (MLR) review would. It ships with its own eval: 12 ads with answer keys, and a grader script, [`scripts/eval.mjs`](scripts/eval.mjs), that decides whether a reviewer passed.
 
