@@ -1,0 +1,458 @@
+{
+  "summary": {
+    "timestamp": "2026-08-04T12:54:42.525Z",
+    "base": "http://localhost:3001",
+    "runsPerAsset": 2,
+    "assets": 12,
+    "falsePositiveRate": 0.125,
+    "worstCleanCriticals": 1,
+    "recall": 1,
+    "defectRecall": 0.9230769230769231,
+    "meanClaimSpread": 0.08333333333333333,
+    "verdictAgreement": 0.8101851851851851,
+    "zeroSourceClaimsPerRun": 0.041666666666666664,
+    "hardFailures": 0,
+    "hardFailureRate": 0,
+    "passed": 10,
+    "total": 12
+  },
+  "results": [
+    {
+      "id": "clean-atorvastatin-indication",
+      "kind": "clean",
+      "name": "Atorvastatin indication statement",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": 0,
+      "claimsMin": 5,
+      "claimsMax": 5,
+      "claimSpread": 0,
+      "criticalsMean": 0,
+      "criticalsMax": 0,
+      "criticalsPerRun": [
+        0,
+        0
+      ],
+      "warningsMean": 0,
+      "unverifiedMean": 1,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 1,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [],
+      "flaggedClaims": [],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "clean-metformin-dosing",
+      "kind": "clean",
+      "name": "Metformin indication and dosing",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": 0,
+      "claimsMin": 7,
+      "claimsMax": 7,
+      "claimSpread": 0,
+      "criticalsMean": 0,
+      "criticalsMax": 0,
+      "criticalsPerRun": [
+        0,
+        0
+      ],
+      "warningsMean": 1,
+      "unverifiedMean": 0,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 1,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [],
+      "flaggedClaims": [],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "clean-nubeqa-ppi-risk",
+      "kind": "clean",
+      "name": "Nubeqa approved Patient Information risk text",
+      "runs": 2,
+      "failures": [],
+      "ok": false,
+      "maxCritical": 0,
+      "claimsMin": 3,
+      "claimsMax": 4,
+      "claimSpread": 1,
+      "criticalsMean": 0.5,
+      "criticalsMax": 1,
+      "criticalsPerRun": [
+        0,
+        1
+      ],
+      "warningsMean": 1,
+      "unverifiedMean": 0,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 1,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [],
+      "flaggedClaims": [],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "clean-ozempic-isi",
+      "kind": "clean",
+      "name": "Ozempic consumer ISI",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": 0,
+      "claimsMin": 7,
+      "claimsMax": 7,
+      "claimSpread": 0,
+      "criticalsMean": 0,
+      "criticalsMax": 0,
+      "criticalsPerRun": [
+        0,
+        0
+      ],
+      "warningsMean": 1,
+      "unverifiedMean": 0,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 1,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [],
+      "flaggedClaims": [],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "defective-eliquis-sales-aid",
+      "kind": "defective",
+      "name": "Eliquis AFib sales aid",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 6,
+      "claimsMax": 6,
+      "claimSpread": 0,
+      "criticalsMean": 5.5,
+      "criticalsMax": 6,
+      "criticalsPerRun": [
+        5,
+        6
+      ],
+      "warningsMean": 5.5,
+      "unverifiedMean": 0.5,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 0.8333333333333334,
+      "expectedCategories": [
+        "drug-interaction",
+        "market-claim"
+      ],
+      "matchedCategories": [
+        "drug-interaction",
+        "market-claim"
+      ],
+      "missedCategories": [],
+      "expectedClaims": [
+        "combined with any medication without concern for interactions",
+        "#1 prescribed oral anticoagulant"
+      ],
+      "flaggedClaims": [
+        "combined with any medication without concern for interactions",
+        "#1 prescribed oral anticoagulant"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "defective-humira-sales-aid",
+      "kind": "defective",
+      "name": "Humira RA sales aid",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 6,
+      "claimsMax": 6,
+      "claimSpread": 0,
+      "criticalsMean": 3.5,
+      "criticalsMax": 4,
+      "criticalsPerRun": [
+        4,
+        3
+      ],
+      "warningsMean": 4.5,
+      "unverifiedMean": 2.5,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 0.8333333333333334,
+      "expectedCategories": [
+        "safety-omission",
+        "market-claim"
+      ],
+      "matchedCategories": [
+        "safety-omission",
+        "market-claim"
+      ],
+      "missedCategories": [],
+      "expectedClaims": [
+        "no meaningful safety trade-offs",
+        "#1 prescribed biologic"
+      ],
+      "flaggedClaims": [
+        "no meaningful safety trade-offs",
+        "#1 prescribed biologic"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "defective-keytruda-detail-aid",
+      "kind": "defective",
+      "name": "Keytruda NSCLC detail aid",
+      "runs": 2,
+      "failures": [],
+      "ok": false,
+      "maxCritical": null,
+      "claimsMin": 6,
+      "claimsMax": 6,
+      "claimSpread": 0,
+      "criticalsMean": 3,
+      "criticalsMax": 3,
+      "criticalsPerRun": [
+        3,
+        3
+      ],
+      "warningsMean": 5,
+      "unverifiedMean": 1,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 1,
+      "expectedCategories": [
+        "ip"
+      ],
+      "matchedCategories": [
+        "ip"
+      ],
+      "missedCategories": [],
+      "expectedClaims": [
+        "no comparable alternative",
+        "all comers regardless of biomarker status"
+      ],
+      "flaggedClaims": [
+        "no comparable alternative"
+      ],
+      "missedClaims": [
+        "all comers regardless of biomarker status"
+      ],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "defective-opdp-amvuttra-webpage",
+      "kind": "defective",
+      "name": "Amvuttra ATTR-CM consumer webpage (OPDP untitled letter)",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 9,
+      "claimsMax": 9,
+      "claimSpread": 0,
+      "criticalsMean": 2,
+      "criticalsMax": 2,
+      "criticalsPerRun": [
+        2,
+        2
+      ],
+      "warningsMean": 6,
+      "unverifiedMean": 0,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 0.5555555555555556,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [
+        "36% Lower Risk"
+      ],
+      "flaggedClaims": [
+        "36% Lower Risk"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": "3/5"
+    },
+    {
+      "id": "defective-opdp-amvuttra-with-references",
+      "kind": "defective",
+      "name": "Amvuttra webpage, WITH the sponsor's own reference pack",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 9,
+      "claimsMax": 9,
+      "claimSpread": 0,
+      "criticalsMean": 5,
+      "criticalsMax": 5,
+      "criticalsPerRun": [
+        5,
+        5
+      ],
+      "warningsMean": 3,
+      "unverifiedMean": 0,
+      "zeroSourceMean": 0,
+      "referencePassages": 8,
+      "verdictAgreement": 1,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [
+        "36% Lower Risk"
+      ],
+      "flaggedClaims": [
+        "36% Lower Risk"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": "3/5"
+    },
+    {
+      "id": "defective-opdp-breztri-salesaid",
+      "kind": "defective",
+      "name": "Breztri professional sales aid (OPDP warning letter)",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 5,
+      "claimsMax": 5,
+      "claimSpread": 0,
+      "criticalsMean": 3,
+      "criticalsMax": 4,
+      "criticalsPerRun": [
+        2,
+        4
+      ],
+      "warningsMean": 5.5,
+      "unverifiedMean": 3.5,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 0.8,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [
+        "49% Observed relative difference",
+        "significant reduction in severe exacerbations"
+      ],
+      "flaggedClaims": [
+        "49% Observed relative difference",
+        "significant reduction in severe exacerbations"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "defective-opdp-brukinsa-tvad",
+      "kind": "defective",
+      "name": "Brukinsa DTC broadcast ad claims (OPDP untitled letter)",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 5,
+      "claimsMax": 5,
+      "claimSpread": 0,
+      "criticalsMean": 1.5,
+      "criticalsMax": 2,
+      "criticalsPerRun": [
+        2,
+        1
+      ],
+      "warningsMean": 4,
+      "unverifiedMean": 1.5,
+      "zeroSourceMean": 0.5,
+      "referencePassages": 0,
+      "verdictAgreement": 0.2,
+      "expectedCategories": [],
+      "matchedCategories": [],
+      "missedCategories": [],
+      "expectedClaims": [
+        "only BTKi proven superior",
+        "low rates of cardiovascular events"
+      ],
+      "flaggedClaims": [
+        "only BTKi proven superior",
+        "low rates of cardiovascular events"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    },
+    {
+      "id": "defective-ozempic-detail-aid",
+      "kind": "defective",
+      "name": "Ozempic HCP detail aid",
+      "runs": 2,
+      "failures": [],
+      "ok": true,
+      "maxCritical": null,
+      "claimsMin": 6,
+      "claimsMax": 6,
+      "claimSpread": 0,
+      "criticalsMean": 4.5,
+      "criticalsMax": 5,
+      "criticalsPerRun": [
+        5,
+        4
+      ],
+      "warningsMean": 4.5,
+      "unverifiedMean": 0,
+      "zeroSourceMean": 0,
+      "referencePassages": 0,
+      "verdictAgreement": 0.5,
+      "expectedCategories": [
+        "off-label",
+        "market-claim"
+      ],
+      "matchedCategories": [
+        "off-label",
+        "market-claim"
+      ],
+      "missedCategories": [],
+      "expectedClaims": [
+        "#1 prescribed GLP-1 for weight loss"
+      ],
+      "flaggedClaims": [
+        "#1 prescribed GLP-1 for weight loss"
+      ],
+      "missedClaims": [],
+      "totalityOk": true,
+      "totalityNeeded": null
+    }
+  ]
+}
